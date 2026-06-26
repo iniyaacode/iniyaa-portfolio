@@ -1,0 +1,186 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:#0b1120;
+color:white;
+overflow-x:hidden;
+}
+
+/* Animated Background */
+
+.background{
+position:fixed;
+width:100%;
+height:100%;
+z-index:-1;
+overflow:hidden;
+}
+
+.blob{
+position:absolute;
+border-radius:50%;
+filter:blur(90px);
+animation:float 12s infinite ease-in-out;
+}
+
+.blob1{
+width:300px;
+height:300px;
+background:#2563eb;
+top:10%;
+left:10%;
+}
+
+.blob2{
+width:250px;
+height:250px;
+background:#9333ea;
+right:10%;
+top:20%;
+}
+
+.blob3{
+width:220px;
+height:220px;
+background:#06b6d4;
+bottom:10%;
+left:40%;
+}
+
+@keyframes float{
+0%,100%{
+transform:translateY(0);
+}
+50%{
+transform:translateY(-40px);
+}
+}
+
+/* Hero */
+
+header{
+text-align:center;
+padding:80px 20px 40px;
+}
+
+.profile-pic{
+width:140px;
+height:140px;
+border-radius:50%;
+object-fit:cover;
+border:4px solid #38bdf8;
+box-shadow:0 0 30px #38bdf8;
+}
+
+h1{
+font-size:3.5rem;
+margin-top:20px;
+}
+
+.tagline{
+color:#38bdf8;
+font-size:1.2rem;
+margin-top:10px;
+}
+
+.subtitle{
+color:#cbd5e1;
+margin-top:10px;
+}
+
+/* Sections */
+
+section{
+max-width:1000px;
+margin:auto;
+padding:40px 20px;
+}
+
+section h2{
+text-align:center;
+margin-bottom:25px;
+color:#38bdf8;
+}
+
+/* Cards */
+
+.card{
+background:rgba(255,255,255,0.05);
+backdrop-filter:blur(15px);
+padding:25px;
+border-radius:20px;
+margin-bottom:20px;
+border:1px solid rgba(255,255,255,0.1);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+box-shadow:0 0 20px rgba(56,189,248,.3);
+}
+
+/* Skills */
+
+.skills{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:15px;
+}
+
+.skills span{
+background:#2563eb;
+padding:10px 20px;
+border-radius:25px;
+}
+
+/* Contact */
+
+.contact p{
+margin-bottom:12px;
+}
+
+.socials{
+text-align:center;
+margin-top:20px;
+}
+
+.socials a{
+color:white;
+font-size:30px;
+margin:0 15px;
+transition:.3s;
+}
+
+.socials a:hover{
+color:#38bdf8;
+}
+
+/* Footer */
+
+footer{
+text-align:center;
+padding:30px;
+color:#94a3b8;
+}
+
+@media(max-width:768px){
+
+h1{
+font-size:2.3rem;
+}
+
+.profile-pic{
+width:110px;
+height:110px;
+}
+
+.skills{
+gap:10px;
+}
+}
